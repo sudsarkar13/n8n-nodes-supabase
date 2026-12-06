@@ -13,14 +13,17 @@
     "automation"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/yourusername/n8n-nodes-supabase",
+  "homepage": "https://github.com/sudsarkar13/n8n-nodes-supabase#readme",
   "author": {
-    "name": "Your Name",
-    "email": "your.email@example.com"
+    "name": "Sudeepta Sarkar",
+    "email": "sudsarkar13@gmail.com"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/n8n-nodes-supabase.git"
+    "url": "git+https://github.com/sudsarkar13/n8n-nodes-supabase.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sudsarkar13/n8n-nodes-supabase/issues"
   },
   "engines": {
     "node": ">=16.10",

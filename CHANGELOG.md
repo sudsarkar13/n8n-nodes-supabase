@@ -179,7 +179,7 @@ If migrating from the built-in n8n Supabase node:
 
 For questions, issues, or feature requests:
 
-- 📖 [Documentation](https://github.com/yourusername/n8n-nodes-supabase/wiki)
-- 🐛 [Bug Reports](https://github.com/yourusername/n8n-nodes-supabase/issues)
-- 💡 [Feature Requests](https://github.com/yourusername/n8n-nodes-supabase/discussions)
+- 📖 [Documentation](https://github.com/sudsarkar13/n8n-nodes-supabase/wiki)
+- 🐛 [Bug Reports](https://github.com/sudsarkar13/n8n-nodes-supabase/issues)
+- 💡 [Feature Requests](https://github.com/sudsarkar13/n8n-nodes-supabase/discussions)
 - 💬 [Community Discord](https://discord.gg/n8n)
